@@ -79,12 +79,13 @@
   text-transform: uppercase;
   letter-spacing: -0.035em;
   line-height: 0.86;
-  font-size: clamp(2.7rem, 9vw, 8rem);
+  font-size: clamp(2.4rem, 8.2vw, 7.2rem); max-width:100%;
 }
 
 .hero-line {
   display: block;
   overflow: hidden;
+  max-width: 100%;
 }
 
 .hero-line-in {
@@ -124,7 +125,8 @@
   letter-spacing: -0.02em;
   line-height: 1;
   text-transform: uppercase;
-  white-space: nowrap;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .hero-name-label {
