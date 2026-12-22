@@ -1,15 +1,29 @@
-# My Portfolio Wesbite - Overview 🚀
+# Mehdi Alam — Portfolio Website
 
-This repository contains the open source version of my porfolio website.
-Do check it out!
+Personal portfolio of Mehdi Alam, Full Stack Developer (React, Node.js, Python, FastAPI, PostgreSQL), based in New Delhi, India. Immediate joiner, open to Full Stack Developer roles in Delhi NCR and Remote.
 
-## Instructions 🛠️
+**Live:** https://mehdiiialam.netlify.app
 
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+## About this site
 
-**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
+A premium dark, editorial-style portfolio with kinetic hero typography, an AI assistant that answers questions about Mehdi, a Cal.com booking section, project showcase, career timeline, skills toolbox, testimonials and contact section.
 
-![Portfolio-Preview](public/images/preview.png)
+## Tech stack
+
+React, TypeScript, Vite, GSAP, Three.js / React Three Fiber, Netlify Functions, HTML, CSS, JavaScript.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
 
 ## License
 
