@@ -7,32 +7,73 @@
     {
       "id": "01",
       "title": "Frontend",
-      "items": ["React.js", "Next.js", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "HTML5", "CSS3"]
+      "items": [
+        "React.js",
+        "Next.js",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3"
+      ]
     },
     {
       "id": "02",
       "title": "Backend",
-      "items": ["Node.js", "Express.js", "FastAPI", "REST APIs", "JWT Auth"]
+      "items": [
+        "Node.js",
+        "Express.js",
+        "FastAPI",
+        "REST APIs",
+        "JWT Auth",
+        "Python",
+        "Prisma",
+        "Gemini API",
+        "Razorpay"
+      ]
     },
     {
       "id": "03",
       "title": "Databases",
-      "items": ["PostgreSQL", "MySQL", "MongoDB"]
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Supabase",
+        "Redis"
+      ]
     },
     {
       "id": "04",
       "title": "Tools & Flow",
-      "items": ["Git", "GitHub", "CI/CD", "Agile / Scrum", "Postman", "VS Code"]
+      "items": [
+        "Git",
+        "GitHub",
+        "CI/CD",
+        "Agile / Scrum",
+        "Postman",
+        "VS Code",
+        "Docker"
+      ]
     },
     {
       "id": "05",
       "title": "Core",
-      "items": ["Data Structures & Algorithms", "State Management", "API Integration", "Performance Optimization"]
+      "items": [
+        "Data Structures & Algorithms",
+        "State Management",
+        "API Integration",
+        "Performance Optimization"
+      ]
     },
     {
       "id": "06",
       "title": "Architecture",
-      "items": ["Client–Server", "MVC Pattern", "Component-Driven UI"]
+      "items": [
+        "Client–Server",
+        "MVC Pattern",
+        "Component-Driven UI"
+      ]
     }
   ]
 }
