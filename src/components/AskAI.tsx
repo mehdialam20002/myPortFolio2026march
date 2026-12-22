@@ -52,7 +52,7 @@ const AskAI = () => {
           content:
             data.answer ||
             data.error ||
-            "Hmm, something went wrong. Try again or email mehdialam20002@gmail.com.",
+            "Hmm, something went wrong. Try again or email mehdialam2002@gmail.com.",
         },
       ]);
     } catch {
@@ -61,7 +61,7 @@ const AskAI = () => {
         {
           role: "assistant",
           content:
-            "I couldn't reach the AI service. Please email mehdialam20002@gmail.com.",
+            "I couldn't reach the AI service. Please email mehdialam2002@gmail.com.",
         },
       ]);
     } finally {

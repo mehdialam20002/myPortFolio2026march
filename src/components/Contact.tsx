@@ -24,6 +24,14 @@ const Contact = () => {
           <MdArrowOutward />
         </a>
 
+        <a
+          href={contact.phoneHref}
+          className="contact-phone"
+          data-cursor="disable"
+        >
+          {contact.phone}
+        </a>
+
         <div className="contact-footer">
           <div className="contact-block">
             <span className="contact-label">Socials</span>

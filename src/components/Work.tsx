@@ -40,15 +40,28 @@ const Work = () => {
             >
               <div className="work-row-link">
                 <span className="work-num">{`0${index + 1}`}</span>
-                <a
-                  className="work-title"
-                  href={project.link}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-cursor="disable"
-                >
-                  {project.title}
-                </a>
+                {project.link ? (
+                  <a
+                    className="work-title"
+                    href={project.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-cursor="disable"
+                  >
+                    {project.title}
+                  </a>
+                ) : (
+                  <span className="work-title">{project.title}</span>
+                )}
+                <span className="work-thumb" aria-hidden="true">
+                  {project.image ? (
+                    <img src={project.image} alt="" loading="lazy" />
+                  ) : (
+                    <span className="work-thumb-placeholder">
+                      {project.title.charAt(0)}
+                    </span>
+                  )}
+                </span>
                 <span className="work-meta">
                   <span className="work-cat">{project.category}</span>
                   {project.impact && (
@@ -58,15 +71,17 @@ const Work = () => {
                 </span>
                 <span className="work-year">{project.year}</span>
                 <span className="work-links">
-                  <a
-                    className="work-link-btn"
-                    href={project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    data-cursor="disable"
-                  >
-                    Live <MdArrowOutward />
-                  </a>
+                  {project.link && (
+                    <a
+                      className="work-link-btn"
+                      href={project.link}
+                      target="_blank"
+                      rel="noreferrer"
+                      data-cursor="disable"
+                    >
+                      Live <MdArrowOutward />
+                    </a>
+                  )}
                   {project.repo && (
                     <a
                       className="work-link-btn"
@@ -91,15 +106,27 @@ const Work = () => {
         className={`work-preview ${active !== null ? "is-visible" : ""}`}
         aria-hidden="true"
       >
-        {projects.map((project, index) => (
-          <img
-            key={project.title}
-            src={project.image}
-            alt=""
-            className={active === index ? "is-shown" : ""}
-            loading="lazy"
-          />
-        ))}
+        {projects.map((project, index) =>
+          project.image ? (
+            <img
+              key={project.title}
+              src={project.image}
+              alt=""
+              className={active === index ? "is-shown" : ""}
+              loading="lazy"
+            />
+          ) : (
+            <div
+              key={project.title}
+              className={`work-preview-placeholder ${
+                active === index ? "is-shown" : ""
+              }`}
+            >
+              <span>{project.title}</span>
+              <small>{project.category}</small>
+            </div>
+          )
+        )}
       </div>
     </section>
   );
